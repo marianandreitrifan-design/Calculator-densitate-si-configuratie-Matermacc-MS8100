@@ -261,15 +261,15 @@ header .badge {
 .preset {
   font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
   font-weight: 500;
-  font-size: 0.8rem;
-  padding: 10px 10px;
+  font-size: 0.78rem;
+  padding: 10px 6px;
   border: 2px solid var(--line);
   background: var(--white);
   color: var(--ink-soft);
   border-radius: 8px;
   cursor: pointer;
   transition: all 0.12s ease;
-  min-width: 42px;
+  min-width: 34px;
   -webkit-appearance: none;
   appearance: none;
   touch-action: manipulation;
@@ -518,6 +518,7 @@ footer {
         <div class="input-wrap">
           <input type="number" inputmode="decimal" class="num-input" id="dr-input-f" value="70" min="20" max="300" step="5">
           <div class="preset-row">
+            <button class="preset" data-value="35">35</button>
             <button class="preset" data-value="45">45</button>
             <button class="preset active" data-value="70">70</button>
             <button class="preset" data-value="140">140</button>
@@ -617,6 +618,7 @@ footer {
         <div class="input-wrap">
           <input type="number" inputmode="decimal" class="num-input" id="dr-input-r" value="70" min="20" max="300" step="5">
           <div class="preset-row" id="dr-presets-r">
+            <button class="preset" data-value="35">35</button>
             <button class="preset" data-value="45">45</button>
             <button class="preset active" data-value="70">70</button>
             <button class="preset" data-value="140">140</button>
